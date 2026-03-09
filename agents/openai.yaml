@@ -1,0 +1,4 @@
+interface:
+  display_name: "A4 Image Export"
+  short_description: "Batch-export PDF, Word, and Excel to A4 images on macOS"
+  default_prompt: "Use $mac-a4-image-export to convert a folder of PDF, Word, and Excel files into portrait A4 images on macOS."
